@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="theme-color" content="#F2F4F6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0E1116" media="(prefers-color-scheme: dark)">
+<title>시나리오 주가 예측 · 코스피 12/30 · 혁진씨의 주식 분석</title>
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="icon" href="../../../static/icon.svg" type="image/svg+xml">
+<link rel="icon" href="../../../static/icon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="../../../static/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="주식 분석">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<script>(function(){try{var r=document.documentElement,t=localStorage.getItem("theme"),u=localStorage.getItem("updown");if(t)r.setAttribute("data-theme",t);if(u)r.setAttribute("data-updown",u);}catch(e){}})();</script>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../../../static/app.css?v=202612051202">
+<script type="speculationrules">{"prefetch": [{"source": "document", "where": {"and": [{"href_matches": "/*"}, {"not": {"selector_matches": "a[target=_blank]"}}]}, "eagerness": "moderate"}]}</script>
+</head>
+<body data-root="../../../" data-build="202612051202">
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<div class="wrap">
+  <header class="top">
+    <div class="brandbox">
+      <a class="brand" href="../../../"><span class="logo"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 17l5-6 4 3 7-9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>혁진씨의 주식 분석</a>
+      <p class="tagline">사라는거 아니에요. 제발 공부하고 매매합시다.<br>지금 당장 안사도 됩니다 ㅠ.</p>
+      <div class="mktclock" data-mkt aria-label="한국장 · 미국장 상태"></div>
+    </div>
+    <nav class="tabs" aria-label="주 메뉴">
+      <a href="../../../"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z" stroke-linecap="round" stroke-linejoin="round"/></svg><span>홈</span></a>
+      <a href="../../../scenarios/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 3v12M6 15a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM18 9a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM18 9c0 5-12 2-12 6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>시나리오</span></a>
+      <a href="../../../stocks/"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3v3M7 17v4M17 3v5M17 15v6M4 6h6v11H4zM14 8h6v7h-6z" stroke-linecap="round" stroke-linejoin="round"/></svg><span>종목</span></a>
+      <a href="../../../picks/"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 7.5a4.5 4.5 0 1 0 0 9 4.5 4.5 0 0 0 0-9zM12 11.5v1" stroke-linecap="round" stroke-linejoin="round"/></svg><span>추천</span></a>
+      <a href="../../../flows/"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 8h14l-3-3M20 16H6l3 3" stroke-linecap="round" stroke-linejoin="round"/></svg><span>수급</span></a>
+      <a href="../../../market/"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 12h4l3-8 4 16 3-8h4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>시장</span></a>
+      <a href="../../../more/"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 6h16M4 12h16M4 18h10" stroke-linecap="round" stroke-linejoin="round"/></svg><span>더보기</span></a>
+    </nav>
+    <div class="search" role="search" data-search data-root="../../../">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM20 20l-4-4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <label class="sr" for="q">종목 검색</label>
+      <input id="q" type="search" placeholder="종목 이름이나 코드로 찾기" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="q-list" aria-autocomplete="list">
+      <ul id="q-list" role="listbox" hidden></ul>
+    </div>
+  </header>
+  <div class="pagehead">
+    <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 3v12M6 15a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM18 9a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM18 9c0 5-12 2-12 6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+    <div><h1>시나리오 · 대응</h1><p>앞으로 갈 수 있는 길을 두세 개로 나누고 확률과 &#39;그 길이면 무엇을 할지&#39;를 적었어요. 뉴스 하나가 아니라 신호가 켜질 때만 움직여요. <span class="stamp" title="마지막 리포트 시각 · 리포트는 평일 저녁 18:10 · 아침 06:10(화~토) 예약이에요. GitHub 예약이라 보통 몇 시간 늦게 오고, 주말엔 없어요">· 12-05 11:51 아침 기준<span data-ago="2026-12-05 11:51"></span> · 다음 12-07(월) 18:10 예약</span></p></div>
+  </div>
+  <nav class="subtabs" aria-label="하위 탭">
+<a href="../../../scenarios/">개요</a><a href="../../../scenarios/g3/">JIN 시나리오 <span class="n">44</span></a><a href="../../../scenarios/forecast/" aria-current="page">📈 주가 예측</a><a href="../../../scenarios/topics/">🧩 주제 시나리오 <span class="n">14</span></a><a href="../../../scenarios/auto/">AI 시나리오 <span class="n">6</span></a><a href="../../../scenarios/auto/score/">AI 성적표 <span class="n">66</span></a><a href="../../../scenarios/score/">📏 성적표 <span class="n">33</span></a><a href="../../../scenarios/rotation/">주도권 이양</a>  </nav>
+  <main id="main">
+
+
+
+
+
+
+<nav class="subtabs" aria-label="예측 보드">
+<a href="../../../scenarios/forecast/">S&amp;P500 12/31</a><a href="../../../scenarios/forecast/kr/" aria-current="page">코스피 12/30</a><a href="../../../scenarios/forecast/sox/">반도체 지수(SOX) 12/31</a><a href="../../../scenarios/forecast/how/">방법</a></nav>
+<section class="card">
+  <h2>12/30 코스피<sup class="fn"><a href="#fn-1" id="fr-1" title="한국 큰 회사들이 모인 시장, 또는 그 전체 점수예요.">1</a></sup>, 어디쯤에서 끝날까? <span class="faint">· 급락 뒤 코스피(KDIP) · 18거래일 남음</span></h2>
+  <div class="banner" style="margin:8px 0 0">정답이 아니라 <b>시나리오<sup class="fn"><a href="#fn-2" id="fr-2" title="앞으로 일어날 수 있는 길을 두세 개로 나눈 거예요. 길마다 확률과 할 일을 적어요.">2</a></sup>를 숫자로 바꾼 참고값</b>이에요. 사고팔기 판정(★)에는 쓰지 않아요.</div>
+  <div class="kpis fc2" style="margin-top:12px">
+    <div><div class="v num">5,321</div><div class="l">가운데 값 · 지금 대비 +1.5%</div></div>
+    <div><div class="v num"><span class="nw">4,483</span><span class="nw">~6,185</span></div><div class="l">10번 중 8번은 이 안(80%)</div></div>
+    <div><div class="v num">55%</div><div class="l">지금(5,242)보다 높을 확률</div></div>
+    <div><div class="v num">+1.7%</div><div class="l">확률 가중 기대 · JIN 확률만 쓰면 +1.1%</div></div>
+  </div>
+<div class="label" style="margin-top:6px">위 숫자 = 시나리오 반 + 통계 기준 반. 시나리오만 <b class="num">5,423</b>(4,616~6,185 · 오를 확률 63%) · 통계 기준(방향 없이 최근 변동 연 51.0%) <b class="num">5,193</b>(4,360~6,185) — 셋 다 기록해 목표일에 채점해요.</div>  <svg class="fcdist" viewBox="0 0 640 190" role="img" aria-label="코스피 2026-12-30 가격 분포: 가운데 5321, 80% 구간 4483~6185">
+    <rect class="fcband" x="133.1" y="30" width="366.9" height="126"/>
+<polygon class="ar sa" points="16.0,156 16.0,156.0 21.1,156.0 26.1,156.0 31.2,156.0 36.3,156.0 41.3,156.0 46.4,156.0 51.5,156.0 56.5,156.0 61.6,156.0 66.7,156.0 71.7,156.0 76.8,156.0 81.9,156.0 86.9,156.0 92.0,156.0 97.1,156.0 102.1,156.0 107.2,156.0 112.3,156.0 117.3,156.0 122.4,156.0 127.5,156.0 132.5,156.0 137.6,156.0 142.7,156.0 147.7,156.0 152.8,156.0 157.9,156.0 162.9,156.0 168.0,156.0 173.1,156.0 178.1,156.0 183.2,156.0 188.3,156.0 193.3,156.0 198.4,156.0 203.5,156.0 208.5,156.0 213.6,156.0 218.7,156.0 223.7,156.0 228.8,156.0 233.9,156.0 238.9,156.0 244.0,156.0 249.1,155.9 254.1,155.9 259.2,155.9 264.3,155.8 269.3,155.8 274.4,155.7 279.5,155.6 284.5,155.4 289.6,155.3 294.7,155.1 299.7,154.8 304.8,154.4 309.9,154.0 314.9,153.5 320.0,152.9 325.1,152.1 330.1,151.2 335.2,150.1 340.3,148.9 345.3,147.4 350.4,145.7 355.5,143.7 360.5,141.5 365.6,139.1 370.7,136.3 375.7,133.3 380.8,130.0 385.9,126.5 390.9,122.7 396.0,118.7 401.1,114.5 406.1,110.2 411.2,105.9 416.3,101.5 421.3,97.2 426.4,93.0 431.5,89.0 436.5,85.3 441.6,81.9 446.7,79.0 451.7,76.5 456.8,74.5 461.9,73.2 466.9,72.4 472.0,72.2 477.1,72.6 482.1,73.7 487.2,75.3 492.3,77.5 497.3,80.2 502.4,83.3 507.5,86.9 512.5,90.7 517.6,94.8 522.7,99.0 527.7,103.4 532.8,107.7 537.9,112.1 542.9,116.3 548.0,120.4 553.1,124.3 558.1,128.0 563.2,131.5 568.3,134.6 573.3,137.5 578.4,140.2 583.5,142.5 588.5,144.6 593.6,146.4 598.7,148.0 603.7,149.4 608.8,150.6 613.9,151.6 618.9,152.4 624.0,153.1 624.0,156"/><polygon class="ar smid" points="16.0,156 16.0,156.0 21.1,156.0 26.1,156.0 31.2,156.0 36.3,156.0 41.3,156.0 46.4,156.0 51.5,156.0 56.5,156.0 61.6,156.0 66.7,156.0 71.7,156.0 76.8,156.0 81.9,156.0 86.9,156.0 92.0,155.9 97.1,155.9 102.1,155.9 107.2,155.8 112.3,155.8 117.3,155.7 122.4,155.6 127.5,155.4 132.5,155.2 137.6,155.0 142.7,154.7 147.7,154.3 152.8,153.9 157.9,153.3 162.9,152.6 168.0,151.7 173.1,150.6 178.1,149.4 183.2,147.9 188.3,146.1 193.3,144.1 198.4,141.7 203.5,139.0 208.5,135.9 213.6,132.4 218.7,128.5 223.7,124.3 228.8,119.6 233.9,114.6 238.9,109.2 244.0,103.5 249.1,97.6 254.1,91.4 259.2,85.2 264.3,78.9 269.3,72.6 274.4,66.6 279.5,60.7 284.5,55.3 289.6,50.3 294.7,45.9 299.7,42.2 304.8,39.2 309.9,37.0 314.9,35.7 320.0,35.3 325.1,35.7 330.1,37.0 335.2,39.2 340.3,42.2 345.3,45.9 350.4,50.3 355.5,55.3 360.5,60.7 365.6,66.6 370.7,72.6 375.7,78.9 380.8,85.2 385.9,91.4 390.9,97.6 396.0,103.5 401.1,109.2 406.1,114.6 411.2,119.6 416.3,124.3 421.3,128.5 426.4,132.4 431.5,135.9 436.5,139.0 441.6,141.7 446.7,144.1 451.7,146.1 456.8,147.9 461.9,149.4 466.9,150.6 472.0,151.7 477.1,152.6 482.1,153.3 487.2,153.9 492.3,154.3 497.3,154.7 502.4,155.0 507.5,155.2 512.5,155.4 517.6,155.6 522.7,155.7 527.7,155.8 532.8,155.8 537.9,155.9 542.9,155.9 548.0,155.9 553.1,156.0 558.1,156.0 563.2,156.0 568.3,156.0 573.3,156.0 578.4,156.0 583.5,156.0 588.5,156.0 593.6,156.0 598.7,156.0 603.7,156.0 608.8,156.0 613.9,156.0 618.9,156.0 624.0,156.0 624.0,156"/><polygon class="ar sd" points="16.0,156 16.0,154.1 21.1,153.6 26.1,153.0 31.2,152.3 36.3,151.5 41.3,150.6 46.4,149.5 51.5,148.2 56.5,146.8 61.6,145.2 66.7,143.4 71.7,141.5 76.8,139.3 81.9,137.0 86.9,134.5 92.0,131.8 97.1,129.0 102.1,126.1 107.2,123.2 112.3,120.2 117.3,117.3 122.4,114.4 127.5,111.6 132.5,109.0 137.6,106.6 142.7,104.5 147.7,102.6 152.8,101.1 157.9,100.0 162.9,99.3 168.0,99.0 173.1,99.1 178.1,99.7 183.2,100.6 188.3,101.9 193.3,103.6 198.4,105.6 203.5,107.9 208.5,110.5 213.6,113.2 218.7,116.0 223.7,118.9 228.8,121.9 233.9,124.9 238.9,127.8 244.0,130.6 249.1,133.3 254.1,135.9 259.2,138.3 264.3,140.6 269.3,142.6 274.4,144.5 279.5,146.2 284.5,147.7 289.6,149.0 294.7,150.1 299.7,151.1 304.8,152.0 309.9,152.7 314.9,153.3 320.0,153.9 325.1,154.3 330.1,154.6 335.2,154.9 340.3,155.2 345.3,155.4 350.4,155.5 355.5,155.6 360.5,155.7 365.6,155.8 370.7,155.8 375.7,155.9 380.8,155.9 385.9,155.9 390.9,156.0 396.0,156.0 401.1,156.0 406.1,156.0 411.2,156.0 416.3,156.0 421.3,156.0 426.4,156.0 431.5,156.0 436.5,156.0 441.6,156.0 446.7,156.0 451.7,156.0 456.8,156.0 461.9,156.0 466.9,156.0 472.0,156.0 477.1,156.0 482.1,156.0 487.2,156.0 492.3,156.0 497.3,156.0 502.4,156.0 507.5,156.0 512.5,156.0 517.6,156.0 522.7,156.0 527.7,156.0 532.8,156.0 537.9,156.0 542.9,156.0 548.0,156.0 553.1,156.0 558.1,156.0 563.2,156.0 568.3,156.0 573.3,156.0 578.4,156.0 583.5,156.0 588.5,156.0 593.6,156.0 598.7,156.0 603.7,156.0 608.8,156.0 613.9,156.0 618.9,156.0 624.0,156.0 624.0,156"/>    <polyline class="tot" points="16.0,154.1 21.1,153.6 26.1,153.0 31.2,152.3 36.3,151.5 41.3,150.6 46.4,149.5 51.5,148.2 56.5,146.8 61.6,145.2 66.7,143.4 71.7,141.5 76.8,139.3 81.9,136.9 86.9,134.4 92.0,131.7 97.1,128.9 102.1,126.0 107.2,123.0 112.3,120.0 117.3,116.9 122.4,113.9 127.5,111.0 132.5,108.2 137.6,105.6 142.7,103.2 147.7,101.0 152.8,99.0 157.9,97.3 162.9,95.9 168.0,94.7 173.1,93.8 178.1,93.0 183.2,92.5 188.3,92.1 193.3,91.7 198.4,91.3 203.5,90.9 208.5,90.3 213.6,89.6 218.7,88.6 223.7,87.2 228.8,85.5 233.9,83.4 238.9,81.0 244.0,78.1 249.1,74.8 254.1,71.2 259.2,67.4 264.3,63.3 269.3,59.0 274.4,54.7 279.5,50.5 284.5,46.4 289.6,42.6 294.7,39.1 299.7,36.1 304.8,33.7 309.9,31.8 314.9,30.6 320.0,30.0 325.1,30.1 330.1,30.9 335.2,32.3 340.3,34.2 345.3,36.7 350.4,39.5 355.5,42.7 360.5,46.0 365.6,49.4 370.7,52.8 375.7,56.1 380.8,59.1 385.9,61.8 390.9,64.2 396.0,66.2 401.1,67.7 406.1,68.8 411.2,69.5 416.3,69.8 421.3,69.7 426.4,69.4 431.5,68.9 436.5,68.3 441.6,67.6 446.7,67.1 451.7,66.6 456.8,66.4 461.9,66.5 466.9,67.0 472.0,67.9 477.1,69.2 482.1,71.0 487.2,73.2 492.3,75.8 497.3,78.9 502.4,82.3 507.5,86.1 512.5,90.1 517.6,94.4 522.7,98.7 527.7,103.1 532.8,107.6 537.9,112.0 542.9,116.2 548.0,120.4 553.1,124.3 558.1,128.0 563.2,131.4 568.3,134.6 573.3,137.5 578.4,140.2 583.5,142.5 588.5,144.6 593.6,146.4 598.7,148.0 603.7,149.4 608.8,150.6 613.9,151.6 618.9,152.4 624.0,153.1"/>
+<polyline class="tot bl" points="16.0,138.9 21.1,137.4 26.1,135.9 31.2,134.3 36.3,132.6 41.3,130.9 46.4,129.1 51.5,127.2 56.5,125.2 61.6,123.2 66.7,121.1 71.7,119.0 76.8,116.8 81.9,114.6 86.9,112.3 92.0,110.0 97.1,107.6 102.1,105.3 107.2,102.9 112.3,100.5 117.3,98.1 122.4,95.7 127.5,93.3 132.5,90.9 137.6,88.6 142.7,86.2 147.7,83.9 152.8,81.7 157.9,79.5 162.9,77.4 168.0,75.3 173.1,73.3 178.1,71.4 183.2,69.5 188.3,67.8 193.3,66.1 198.4,64.5 203.5,63.0 208.5,61.7 213.6,60.4 218.7,59.3 223.7,58.2 228.8,57.3 233.9,56.5 238.9,55.8 244.0,55.3 249.1,54.8 254.1,54.5 259.2,54.3 264.3,54.2 269.3,54.2 274.4,54.4 279.5,54.6 284.5,55.0 289.6,55.5 294.7,56.1 299.7,56.8 304.8,57.5 309.9,58.4 314.9,59.4 320.0,60.4 325.1,61.6 330.1,62.8 335.2,64.0 340.3,65.4 345.3,66.8 350.4,68.3 355.5,69.8 360.5,71.4 365.6,73.0 370.7,74.7 375.7,76.4 380.8,78.1 385.9,79.9 390.9,81.6 396.0,83.4 401.1,85.2 406.1,87.1 411.2,88.9 416.3,90.7 421.3,92.5 426.4,94.4 431.5,96.2 436.5,98.0 441.6,99.8 446.7,101.6 451.7,103.3 456.8,105.0 461.9,106.8 466.9,108.5 472.0,110.1 477.1,111.7 482.1,113.4 487.2,114.9 492.3,116.5 497.3,118.0 502.4,119.4 507.5,120.9 512.5,122.3 517.6,123.6 522.7,125.0 527.7,126.3 532.8,127.5 537.9,128.7 542.9,129.9 548.0,131.1 553.1,132.2 558.1,133.2 563.2,134.3 568.3,135.3 573.3,136.2 578.4,137.2 583.5,138.1 588.5,138.9 593.6,139.7 598.7,140.5 603.7,141.3 608.8,142.0 613.9,142.7 618.9,143.4 624.0,144.0"/>    <line class="ax" x1="16" x2="624" y1="156" y2="156"/>
+<text class="tk" x="28.9" y="176" text-anchor="middle">4,000</text><text class="tk" x="136.7" y="176" text-anchor="middle">4,500</text><text class="tk" x="244.5" y="176" text-anchor="middle">5,000</text><text class="tk" x="352.3" y="176" text-anchor="middle">5,500</text><text class="tk" x="460.1" y="176" text-anchor="middle">6,000</text><text class="tk" x="567.9" y="176" text-anchor="middle">6,500</text>    <line class="md" x1="313.7" x2="313.7" y1="30" y2="156"/>
+<line class="now" x1="296.6" x2="296.6" y1="16" y2="156"/><text class="nt" x="296.6" y="14" text-anchor="middle">지금 5,242</text><text class="al sa" x="470.9" y="118.1" text-anchor="middle">A 32%</text><text class="al smid" x="337.7" y="99.7" text-anchor="middle">B 46%</text><text class="al sd" x="169.1" y="131.5" text-anchor="middle">C 22%</text>  </svg>
+  <div class="label">색 = 갈래(위쪽 갈래일수록 빨강, 아래쪽일수록 파랑) · 굵은 선 = 갈래를 모두 섞은 분포 · 가는 점선 곡선 = 통계 기준 · 옅은 띠 = 80% 구간 · 점선 = 가운데 값(띠 · 가운데 값은 시나리오 반 + 통계 기준 반)</div>
+  <h3 style="margin:14px 0 4px">중간 점검 — 같은 길의 앞 구간 <span class="faint">· 목표일이 더 이른 보드 2개</span></h3>
+  <div class="tablewrap"><table>
+    <thead><tr><th>목표일</th><th class="r">가운데</th><th class="r">80% 구간</th><th>가장 유력 · 결과</th></tr></thead>
+    <tbody>    <tr><td><a href="../../../scenarios/forecast/kye/">12/30</a> <span class="faint nw">마감</span><div class="label">연말 코스피(KYE)</div></td>
+<td class="r num">—</td>
+      <td class="r num nw"></td>
+      <td><b>C</b> 6,250 하회 — 여름 급락의 재연 적중 ✅ </td></tr>    <tr><td><a href="../../../scenarios/forecast/kern/">11/20</a> <span class="faint nw">마감</span><div class="label">실적 시즌 코스피(KERN)</div></td>
+<td class="r num">실제 4,870</td>
+      <td class="r num nw">5,700~6,300</td>
+      <td><b>C</b> 실망 · 위험회피 적중 ✅ 80% 구간 밖 <span class="faint">· 기록 18일 중 0일 안</span></td></tr></tbody>
+  </table></div>
+  <div class="label" style="margin-top:4px">목표일이 다른 보드는 겹치는 예측이 아니라 같은 길의 앞 구간을 따로 잰 것이에요(숫자는 그 보드의 머리 숫자) — 날짜를 누르면 그 보드 자세히.</div>
+</section>
+<section class="card">
+  <h2>갈래별 확률 — JIN 확률 → 계기로 보정</h2>
+  <ul class="plain fcbr"><li>
+    <div class="fcn"><span class="sw sa"></span><b>KDIP-A</b> 되돌림 랠리 — 5,700 위에서 연말</div>
+    <div class="fcv"><span class="nw">코스피 <b class="num">5,700~6,400</b> <span class="faint">(+15.4%)</span></span>
+      <span class="nw">JIN <b class="num">28%</b> → 계기 보정 <b class="num">32%</b> <span class="up">▲</span> <span class="faint">· 통계 기준 25%</span></span>
+</div>
+  </li><li>
+    <div class="fcn"><span class="sw smid"></span><b>KDIP-B</b> 바닥 다지기 — 5,000~5,700</div>
+    <div class="fcv"><span class="nw">코스피 <b class="num">5,000~5,700</b> <span class="faint">(+2.1%)</span></span>
+      <span class="nw">JIN <b class="num">37%</b> → 계기 보정 <b class="num">46%</b> <span class="up">▲</span> <span class="faint">· 통계 기준 35%</span></span>
+</div>
+  </li><li>
+    <div class="fcn"><span class="sw sd"></span><b>KDIP-C</b> 2차 하락 — 5,000 아래에서 연말</div>
+    <div class="fcv"><span class="nw">코스피 <b class="num">4,300~5,000</b> <span class="faint">(−11.3%)</span></span>
+      <span class="nw">JIN <b class="num">35%</b> → 계기 보정 <b class="num">22%</b> <span class="down">▼</span> <span class="faint">· 통계 기준 39%</span></span>
+</div>
+  </li></ul>
+  <div class="label" style="margin-top:6px">JIN 확률은 바꾸지 않았어요 — 오른쪽 칸은 사이트가 계기로 다시 잰 값이고, 둘을 나란히 보여요. 통계 기준 = 방향 없이 최근 변동대로만 움직일 때 목표일 값이 그 갈래 범위 쪽일 몫이에요(평소 변동만 — 급락 같은 꼬리는 못 봐요). JIN 확률이 이보다 크게 높으면 '변동에 비해 낙관 · 비관'이라는 신호예요.</div>
+</section>
+<section class="card">
+  <h2>지금 계기는 어느 갈래 쪽? <span class="faint">· 계기 3개 반영</span></h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th>계기</th><th class="r">지금</th><th>들어맞는 갈래</th></tr></thead>
+    <tbody><tr><td>원/달러 환율<sup class="fn"><a href="#fn-3" id="fr-3" title="원화와 달러를 바꾸는 값이에요. 미국 주식은 주가와 환율이 같이 움직여요.">3</a></sup></td><td class="r num nw">1,316원 <span class="faint">✅</span></td>
+      <td><b>A</b> <span class="faint">~1,340원</span></td></tr><tr><td>필라델피아 반도체</td><td class="r num nw">9,362 <span class="faint">✅</span></td>
+      <td><b>B</b> <span class="faint">9,200~10,800</span></td></tr><tr><td>VIX<sup class="fn"><a href="#fn-4" id="fr-4" title="미국 주식시장의 불안 지수예요. 20을 넘으면 겁먹은 시장이에요.">4</a></sup>(불안 지수<sup class="fn"><a href="#fn-5" id="fr-5" title="여러 회사 주가를 한데 묶어 매긴 점수예요.">5</a></sup>)</td><td class="r num nw">18.5 <span class="faint">✅</span></td>
+      <td><b>B</b> <span class="faint">18.0~24.0</span></td></tr></tbody>
+  </table></div>
+</section>
+<section class="card">
+  <h2>이 보드로 본 종목 <span class="faint">· 12/30까지 기대 · 섹터가 걸린 101종목</span></h2>
+  <div class="grid2 fcgrid">
+    <div><h3>시나리오가 밀어 주는 쪽</h3><ul class="plain fcl"><li><a href="../../../s/000660/">SK하이닉스</a> <b class="num">+5.2%</b> <span class="faint">β 1.34 · 메모리 반도체</span></li><li><a href="../../../k/s/006800/">미래에셋증권</a> <b class="num">+4.9%</b> <span class="faint">β 1.01 · 한국 금융·고배당</span></li><li><a href="../../../k/s/032830/">삼성생명</a> <b class="num">+4.8%</b> <span class="faint">β 0.98 · 한국 금융·고배당</span></li><li><a href="../../../k/s/240810/">원익IPS</a> <b class="num">+4.8%</b> <span class="faint">β 1.23 · 메모리 반도체</span></li><li><a href="../../../s/005930/">삼성전자</a> <b class="num">+4.7%</b> <span class="faint">β 1.2 · 메모리 반도체</span></li><li><a href="../../../s/042700/">한미반도체</a> <b class="num">+4.7%</b> <span class="faint">β 1.21 · 메모리 반도체</span></li></ul></div>
+<div><h3>시나리오가 누르는 쪽</h3><ul class="plain fcl"><li><a href="../../../k/s/280360/">롯데웰푸드</a> <b class="num">+0.8%</b> <span class="faint">β 0.33 · 필수소비재·유틸리티</span></li><li><a href="../../../k/s/004370/">농심</a> <b class="num">+0.9%</b> <span class="faint">β 0.36 · 필수소비재·유틸리티</span></li><li><a href="../../../k/s/271560/">오리온</a> <b class="num">+0.9%</b> <span class="faint">β 0.34 · 필수소비재·유틸리티</span></li><li><a href="../../../k/s/097950/">CJ제일제당</a> <b class="num">+1%</b> <span class="faint">β 0.37 · 필수소비재·유틸리티</span></li></ul></div>  </div>
+  <div class="label" style="margin-top:6px">한 종목은 지수보다 훨씬 넓게 움직여요 — 종목 쪽에 '개별 흔들림(80%)'을 같이 적었어요.</div>
+</section>
+
+  </main><aside class="fnbox" aria-label="단어 풀이"><h2>단어 풀이 <span class="faint">· 이 쪽에 나온 어려운 말</span></h2><dl class="fnlist"><dt id="fn-1"><a href="#fr-1">1</a> 코스피</dt><dd>한국 큰 회사들이 모인 시장, 또는 그 전체 점수예요.</dd><dt id="fn-2"><a href="#fr-2">2</a> 시나리오</dt><dd>앞으로 일어날 수 있는 길을 두세 개로 나눈 거예요. 길마다 확률과 할 일을 적어요.</dd><dt id="fn-3"><a href="#fr-3">3</a> 환율</dt><dd>원화와 달러를 바꾸는 값이에요. 미국 주식은 주가와 환율이 같이 움직여요.</dd><dt id="fn-4"><a href="#fr-4">4</a> VIX</dt><dd>미국 주식시장의 불안 지수예요. 20을 넘으면 겁먹은 시장이에요.</dd><dt id="fn-5"><a href="#fr-5">5</a> 지수</dt><dd>여러 회사 주가를 한데 묶어 매긴 점수예요.</dd></dl></aside>
+  <footer>
+    <p class="disclaim" role="note"><b>⚠ 투자 책임 안내</b> — 이 사이트는 개인 투자 규칙을 점검하는 곳이에요. <b>투자 자문이나 매수·매도 추천이 아니에요.</b> 모든 판단과 책임은 본인에게 있어요. 여기 나온 목록·점수·과거 성적은 앞으로의 수익을 보장하지 않고, 원금을 잃을 수 있어요.</p>
+    <p>매수 판단은 정해진 규칙으로만 내려요. <span class="badge opinion">의견</span> 표시가 붙은 건 참고용이에요. 가격은 모두 일봉 종가 기준이에요.</p>
+    <p>리포트 12-05 11:51 아침 기준(다음 12-07(월) 18:10 예약 — 평일 저녁 · 아침만, 보통 몇 시간 늦게 와요) · 사이트 시세 · 뉴스 업데이트 12-05 12:02 KST<span data-ago="202612051202"></span> · 시세 출처 yfinance·FinanceDataReader · 검색엔진에 노출하지 않아요</p>
+    <div class="set">
+      <button type="button" data-set="theme">밝게/어둡게</button>
+      <button type="button" data-set="updown">상승색: 한국식/미국식</button>
+      <button type="button" data-help>⌨ 편의기능 · 단축키</button>
+      <button type="button" data-sharepage>🔗 이 쪽 공유</button>
+      <button type="button" data-install hidden>📲 홈 화면에 설치</button>
+    </div>
+  </footer>
+</div>
+<div class="toast" data-toast role="status" aria-live="polite" hidden></div>
+<script src="../../../static/ui.js?v=202612051202" defer></script>
+<script src="../../../static/hol.js?v=202612051202" defer></script>
+<script src="../../../static/mkt.js?v=202612051202" defer></script>
+<script src="../../../static/conv.js?v=202612051202" defer></script>
+</body>
+</html>
