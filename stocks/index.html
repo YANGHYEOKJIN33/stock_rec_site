@@ -1,0 +1,472 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="theme-color" content="#F2F4F6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0E1116" media="(prefers-color-scheme: dark)">
+<title>종목 · 관심종목 · 혁진씨의 주식 분석</title>
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" href="../static/icon.svg" type="image/svg+xml">
+<link rel="icon" href="../static/icon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="../static/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="주식 분석">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<script>(function(){try{var r=document.documentElement,t=localStorage.getItem("theme"),u=localStorage.getItem("updown");if(t)r.setAttribute("data-theme",t);if(u)r.setAttribute("data-updown",u);}catch(e){}})();</script>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../static/app.css?v=202612121902">
+<script type="speculationrules">{"prefetch": [{"source": "document", "where": {"and": [{"href_matches": "/*"}, {"not": {"selector_matches": "a[target=_blank]"}}]}, "eagerness": "moderate"}]}</script>
+</head>
+<body data-root="../" data-build="202612121902">
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<div class="wrap">
+  <header class="top">
+    <div class="brandbox">
+      <a class="brand" href="../"><span class="logo"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 17l5-6 4 3 7-9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>혁진씨의 주식 분석</a>
+      <p class="tagline">사라는거 아니에요. 제발 공부하고 매매합시다.<br>지금 당장 안사도 됩니다 ㅠ.</p>
+      <div class="mktclock" data-mkt aria-label="한국장 · 미국장 상태"></div>
+    </div>
+    <nav class="tabs" aria-label="주 메뉴">
+      <a href="../"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z" stroke-linecap="round" stroke-linejoin="round"/></svg><span>홈</span></a>
+      <a href="../scenarios/"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 3v12M6 15a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM18 9a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM18 9c0 5-12 2-12 6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>시나리오</span></a>
+      <a href="../stocks/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3v3M7 17v4M17 3v5M17 15v6M4 6h6v11H4zM14 8h6v7h-6z" stroke-linecap="round" stroke-linejoin="round"/></svg><span>종목</span></a>
+      <a href="../picks/"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 7.5a4.5 4.5 0 1 0 0 9 4.5 4.5 0 0 0 0-9zM12 11.5v1" stroke-linecap="round" stroke-linejoin="round"/></svg><span>추천</span></a>
+      <a href="../flows/"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 8h14l-3-3M20 16H6l3 3" stroke-linecap="round" stroke-linejoin="round"/></svg><span>수급</span></a>
+      <a href="../market/"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 12h4l3-8 4 16 3-8h4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>시장</span></a>
+      <a href="../more/"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 6h16M4 12h16M4 18h10" stroke-linecap="round" stroke-linejoin="round"/></svg><span>더보기</span></a>
+    </nav>
+    <div class="search" role="search" data-search data-root="../">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM20 20l-4-4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <label class="sr" for="q">종목 검색</label>
+      <input id="q" type="search" placeholder="종목 이름이나 코드로 찾기" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="q-list" aria-autocomplete="list">
+      <ul id="q-list" role="listbox" hidden></ul>
+    </div>
+  </header>
+  <div class="pagehead">
+    <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3v3M7 17v4M17 3v5M17 15v6M4 6h6v11H4zM14 8h6v7h-6z" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+    <div><h1>종목</h1><p>어떤 종목을 지금 살 수 있는지, 산다면 얼마에 사고 언제 파는지 한 장씩 정리했어요. <span class="stamp" title="마지막 리포트 시각 · 리포트는 평일 저녁 18:10 · 아침 06:10(화~토) 예약이에요. GitHub 예약이라 보통 몇 시간 늦게 오고, 주말엔 없어요">· 12-12 11:22 아침 기준<span data-ago="2026-12-12 11:22"></span> · 다음 12-14(월) 18:10 예약</span></p></div>
+  </div>
+  <nav class="subtabs" aria-label="하위 탭">
+<a href="../stocks/mine/">☆ 내 관심종목</a><a href="../stocks/screener/">🔎 조건 검색</a><a href="../stocks/" aria-current="page">관심종목 <span class="n">63</span></a><a href="../stocks/kr/">한국 대형주 <span class="n">299</span></a><a href="../stocks/us/">미국 대형주 <span class="n">518</span></a><a href="../stocks/us-small/">미국 소형주 <span class="n">649</span></a><a href="../stocks/compare/">두 종목 비교</a>  </nav>
+  <main id="main">
+<section class="card span" data-cardlist data-srcs="../data/list_watch.json" data-root="../">
+  <div class="row" style="align-items:flex-start">
+    <div><h2 style="margin:0">관심종목 <span class="faint">63개</span></h2>
+      <p class="sub" style="margin:4px 0 0">직접 고른 관심종목이에요. 텔레그램 리포트와 같은 판정이에요.</p></div>
+  </div>
+  <div class="levelbar" role="img" aria-label="관찰 25개, 피하기 38개" style="margin-top:14px">
+<i class="tone-watch" style="flex:25"></i><i class="tone-stop" style="flex:38"></i>  </div>
+  <div class="filters" role="group" aria-label="걸러 보기">
+    <button type="button" data-lv="all" aria-pressed="true">전체 63</button>
+<button type="button" data-lv="watch" aria-pressed="false" class="tone-watch"><span class="sw"></span>관찰 25</button><button type="button" data-lv="avoid" aria-pressed="false" class="tone-stop"><span class="sw"></span>피하기 38</button>  </div>
+  <div class="filters" style="margin-top:10px">
+    <label class="sr" for="lq">이 목록에서 찾기</label>
+    <input id="lq" type="search" data-q placeholder="이 목록에서 이름·코드로 찾기" autocomplete="off">
+    <label class="sr" for="ls">정렬</label>
+    <select id="ls" data-sort><option value="best">좋은 순서</option><option value="near">매수가에 가까운 순</option><option value="pr">오를 가능성 높은 순</option><option value="rs">시장보다 강한 순</option><option value="d1">오늘 많이 오른 순</option></select>
+    <span class="label" data-count aria-live="polite"></span>
+  </div>
+  <ul class="cards" style="margin-top:14px">
+<li><a class="scard" href="../s/META/">
+  <div class="top2"><div style="min-width:0"><div class="nm">메타</div><div class="cd" title="커뮤니케이션">META · 커뮤니케이션</div></div><span class="pill tone-watch"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z" stroke-linecap="round" stroke-linejoin="round"/></svg>관찰</span></div>
+  <div class="px">687.34<span class="up">+5.8%</span></div>
+  <div class="meta">매수가 673.42 · 이미 넘음 · 조건 3/5 · <span class="ct tone-go" title="차트 유형(참고) 주도주 · 매수 자리 · 점수 79 · 방향 상승 우세">🧭주도·매수 자리</span></div>
+  <div class="pmini" title="1차 목표에 손절보다 먼저 닿은 비율 — 지난 1년 비슷한 거리(모든 기법) 4266번 · 규칙 매수가 기준"><span class="pbl">오를 가능성</span><span class="pb" aria-hidden="true"><i class="tone-go" style="width:66%"></i></span><b class="num">66<small>%</small></b><span class="stt tone-go">높음</span></div>
+
+<div class="ladder" role="img" aria-label="손절가 606.08, 매수가 673.42, 1차 목표 708.60, 지금 687.34">
+  <span class="track"></span>
+  <span class="loss" style="left:9.4%;width:52.3%"></span>
+  <span class="gain" style="left:61.7%;width:27.3%"></span>
+  <span class="tick" style="left:9.4%"></span><span class="tick" style="left:61.7%;background:var(--accent)"></span><span class="tick" style="left:89.0%"></span>
+  <span class="tl" style="left:9.4%">손절</span><span class="tl" style="left:61.7%;color:var(--accent)">매수가</span><span class="tl" style="left:89.0%">목표</span>
+  <span class="now" style="left:72.5%"><b>지금</b><i></i><s></s></span>
+</div>
+</a><button type="button" class="star" data-star="META" data-name="메타" aria-pressed="false" aria-label="메타 내 관심종목에 넣기/빼기">☆</button></li>
+<li><a class="scard" href="../s/VRSK/">
+  <div class="top2"><div style="min-width:0"><div class="nm">버리스크</div><div class="cd" title="산업재">VRSK · 산업재</div></div><span class="pill tone-watch"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z" stroke-linecap="round" stroke-linejoin="round"/></svg>관찰</span></div>
+  <div class="px">211.05<span class="down">−0.1%</span></div>
+  <div class="meta">매수가 215.86 · 2.3% 남음 · 조건 2/5 · <span class="ct tone-ready" title="차트 유형(참고) 주도주 · 돌파 대기 · 점수 82 · 방향 상승 우세">🧭주도·돌파 대기</span></div>
+  <div class="pmini" title="1차 목표에 손절보다 먼저 닿은 비율 — 지난 1년 비슷한 거리(모든 기법) 4266번 · 규칙 매수가 기준"><span class="pbl">오를 가능성</span><span class="pb" aria-hidden="true"><i class="tone-go" style="width:66%"></i></span><b class="num">66<small>%</small></b><span class="stt tone-go">높음</span></div>
+
+<div class="ladder" role="img" aria-label="손절가 194.27, 매수가 215.86, 1차 목표 225.48, 지금 211.05">
+  <span class="track"></span>
+  <span class="loss" style="left:9.8%;width:54.5%"></span>
+  <span class="gain" style="left:64.3%;width:24.3%"></span>
+  <span class="tick" style="left:9.8%"></span><span class="tick" style="left:64.3%;background:var(--accent)"></span><span class="tick" style="left:88.6%"></span>
+  <span class="tl" style="left:9.8%">손절</span><span class="tl" style="left:64.3%;color:var(--accent)">매수가</span><span class="tl" style="left:88.6%">목표</span>
+  <span class="now" style="left:52.2%"><b>지금</b><i></i><s></s></span>
+</div>
+</a><button type="button" class="star" data-star="VRSK" data-name="버리스크" aria-pressed="false" aria-label="버리스크 내 관심종목에 넣기/빼기">☆</button></li>
+<li><a class="scard" href="../s/000500/">
+  <div class="top2"><div style="min-width:0"><div class="nm">가온전선</div><div class="cd" title="절연선 및 케이블 제조업">000500 · 절연선 및 케이블 제조업</div></div><span class="pill tone-watch"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z" stroke-linecap="round" stroke-linejoin="round"/></svg>관찰</span></div>
+  <div class="px">248,500<span class="down">−5.9%</span></div>
+  <div class="meta">매수가 285,000 · 14.7% 남음 · 조건 2/5 · <span class="ct tone-ready" title="차트 유형(참고) 주도주 · 돌파 대기 · 점수 80 · 방향 상승 쪽">🧭주도·돌파 대기</span></div>
+  <div class="pmini" title="1차 목표에 손절보다 먼저 닿은 비율 — 지난 1년 같은 기법 · 비슷한 거리 238번 · 차트 자리 &#39;이평선 눌림목&#39; 기준"><span class="pbl">오를 가능성</span><span class="pb" aria-hidden="true"><i class="tone-ready" style="width:51%"></i></span><b class="num">51<small>%</small></b><span class="stt tone-ready">반 이상</span></div>
+
+<div class="ladder" role="img" aria-label="손절가 256,500, 매수가 285,000, 1차 목표 326,000, 지금 248,500">
+  <span class="track"></span>
+  <span class="loss" style="left:14.6%;width:32.0%"></span>
+  <span class="gain" style="left:46.6%;width:46.1%"></span>
+  <span class="tick" style="left:14.6%"></span><span class="tick" style="left:46.6%;background:var(--accent)"></span><span class="tick" style="left:92.7%"></span>
+  <span class="tl" style="left:14.6%">손절</span><span class="tl" style="left:46.6%;color:var(--accent)">매수가</span><span class="tl" style="left:92.7%">목표</span>
+  <span class="now" style="left:5.6%"><b>지금</b><i></i><s></s></span>
+</div>
+</a><button type="button" class="star" data-star="000500" data-name="가온전선" aria-pressed="false" aria-label="가온전선 내 관심종목에 넣기/빼기">☆</button></li>
+<li><a class="scard" href="../s/PLTR/">
+  <div class="top2"><div style="min-width:0"><div class="nm">팔란티어</div><div class="cd" title="정보기술">PLTR · 정보기술</div></div><span class="pill tone-watch"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z" stroke-linecap="round" stroke-linejoin="round"/></svg>관찰</span></div>
+  <div class="px">179.83<span class="down">−0.6%</span></div>
+  <div class="meta">매수가 192.22 · 6.9% 남음 · 조건 2/5 · <span class="ct tone-ready" title="차트 유형(참고) 주도주 · 돌파 대기 · 점수 69 · 방향 상승 쪽">🧭주도·돌파 대기</span></div>
+  <div class="pmini" title="1차 목표에 손절보다 먼저 닿은 비율 — 지난 1년 비슷한 거리(모든 기법) 4266번 · 규칙 매수가 기준"><span class="pbl">오를 가능성</span><span class="pb" aria-hidden="true"><i class="tone-go" style="width:66%"></i></span><b class="num">66<small>%</small></b><span class="stt tone-go">높음</span></div>
+
+<div class="ladder" role="img" aria-label="손절가 173.00, 매수가 192.22, 1차 목표 198.88, 지금 179.83">
+  <span class="track"></span>
+  <span class="loss" style="left:10.4%;width:57.7%"></span>
+  <span class="gain" style="left:68.1%;width:20.0%"></span>
+  <span class="tick" style="left:10.4%"></span><span class="tick" style="left:68.1%;background:var(--accent)"></span><span class="tick" style="left:88.1%"></span>
+  <span class="tl" style="left:10.4%">손절</span><span class="tl" style="left:68.1%;color:var(--accent)">매수가</span><span class="tl" style="left:88.1%">목표</span>
+  <span class="now" style="left:30.9%"><b>지금</b><i></i><s></s></span>
+</div>
+</a><button type="button" class="star" data-star="PLTR" data-name="팔란티어" aria-pressed="false" aria-label="팔란티어 내 관심종목에 넣기/빼기">☆</button></li>
+<li><a class="scard" href="../s/MRNA/">
+  <div class="top2"><div style="min-width:0"><div class="nm">모더나</div><div class="cd" title="헬스케어">MRNA · 헬스케어</div></div><span class="pill tone-watch"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z" stroke-linecap="round" stroke-linejoin="round"/></svg>관찰</span></div>
+  <div class="px">235.11<span class="down">−1.5%</span></div>
+  <div class="meta">매수가 271.39 · 15.4% 남음 · 조건 2/5 · <span class="ct tone-ready" title="차트 유형(참고) 주도주 · 눌림목 · 점수 86 · 방향 상승 쪽">🧭주도·눌림목</span></div>
+  <div class="pmini" title="1차 목표에 손절보다 먼저 닿은 비율 — 지난 1년 비슷한 거리(모든 기법) 4266번 · 규칙 매수가 기준"><span class="pbl">오를 가능성</span><span class="pb" aria-hidden="true"><i class="tone-go" style="width:66%"></i></span><b class="num">66<small>%</small></b><span class="stt tone-go">높음</span></div>
+
+<div class="ladder" role="img" aria-label="손절가 244.25, 매수가 271.39, 1차 목표 280.80, 지금 235.11">
+  <span class="track"></span>
+  <span class="loss" style="left:24.7%;width:48.5%"></span>
+  <span class="gain" style="left:73.2%;width:16.8%"></span>
+  <span class="tick" style="left:24.7%"></span><span class="tick" style="left:73.2%;background:var(--accent)"></span><span class="tick" style="left:90.0%"></span>
+  <span class="tl" style="left:24.7%">손절</span><span class="tl" style="left:73.2%;color:var(--accent)">매수가</span><span class="tl" style="left:90.0%">목표</span>
+  <span class="now" style="left:8.4%"><b>지금</b><i></i><s></s></span>
+</div>
+</a><button type="button" class="star" data-star="MRNA" data-name="모더나" aria-pressed="false" aria-label="모더나 내 관심종목에 넣기/빼기">☆</button></li>
+<li><a class="scard" href="../s/018260/">
+  <div class="top2"><div style="min-width:0"><div class="nm">삼성에스디에스</div><div class="cd" title="컴퓨터 프로그래밍, 시스템 통합 및 관리업">018260 · 컴퓨터 프로그래밍, 시스…</div></div><span class="pill tone-watch"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z" stroke-linecap="round" stroke-linejoin="round"/></svg>관찰</span></div>
+  <div class="px">279,000<span class="down">−6.1%</span></div>
+  <div class="meta">매수가 299,000 · 7.2% 남음 · 조건 1/5 · <span class="ct tone-wait" title="차트 유형(참고) 주도주 · 많이 오름 · 점수 82 · 방향 상승 쪽">🧭주도·많이 오름</span></div>
+  <div class="pmini" title="1차 목표에 손절보다 먼저 닿은 비율 — 지난 1년 비슷한 거리(모든 기법) 928번 · 규칙 매수가 기준"><span class="pbl">오를 가능성</span><span class="pb" aria-hidden="true"><i class="tone-stop" style="width:29%"></i></span><b class="num">29<small>%</small></b><span class="stt tone-stop">낮음</span></div>
+
+<div class="ladder" role="img" aria-label="손절가 269,100, 매수가 299,000, 1차 목표 388,500, 지금 279,000">
+  <span class="track"></span>
+  <span class="loss" style="left:4.1%;width:22.5%"></span>
+  <span class="gain" style="left:26.6%;width:67.5%"></span>
+  <span class="tick" style="left:4.1%"></span><span class="tick" style="left:26.6%;background:var(--accent)"></span><span class="tick" style="left:94.1%"></span>
+  <span class="tl" style="left:4.1%">손절</span><span class="tl" style="left:26.6%;color:var(--accent)">매수가</span><span class="tl" style="left:94.1%">목표</span>
+  <span class="now" style="left:11.5%"><b>지금</b><i></i><s></s></span>
+</div>
+</a><button type="button" class="star" data-star="018260" data-name="삼성에스디에스" aria-pressed="false" aria-label="삼성에스디에스 내 관심종목에 넣기/빼기">☆</button></li>
+<li><a class="scard" href="../s/LMT/">
+  <div class="top2"><div style="min-width:0"><div class="nm">록히드마틴</div><div class="cd" title="산업재">LMT · 산업재</div></div><span class="pill tone-watch"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z" stroke-linecap="round" stroke-linejoin="round"/></svg>관찰</span></div>
+  <div class="px">610.34<span class="down">−1.3%</span></div>
+  <div class="meta">매수가 628.76 · 3.0% 남음 · 조건 1/5 · <span class="ct tone-watch" title="차트 유형(참고) 상승 추세 · 2군 · 점수 80 · 방향 상승 우세">🧭상승 2군</span></div>
+  <div class="pmini" title="1차 목표에 손절보다 먼저 닿은 비율 — 지난 1년 비슷한 거리(모든 기법) 4266번 · 규칙 매수가 기준"><span class="pbl">오를 가능성</span><span class="pb" aria-hidden="true"><i class="tone-go" style="width:66%"></i></span><b class="num">66<small>%</small></b><span class="stt tone-go">높음</span></div>
+
+<div class="ladder" role="img" aria-label="손절가 565.88, 매수가 628.76, 1차 목표 649.43, 지금 610.34">
+  <span class="track"></span>
+  <span class="loss" style="left:10.5%;width:58.3%"></span>
+  <span class="gain" style="left:68.8%;width:19.2%"></span>
+  <span class="tick" style="left:10.5%"></span><span class="tick" style="left:68.8%;background:var(--accent)"></span><span class="tick" style="left:88.0%"></span>
+  <span class="tl" style="left:10.5%">손절</span><span class="tl" style="left:68.8%;color:var(--accent)">매수가</span><span class="tl" style="left:88.0%">목표</span>
+  <span class="now" style="left:51.7%"><b>지금</b><i></i><s></s></span>
+</div>
+</a><button type="button" class="star" data-star="LMT" data-name="록히드마틴" aria-pressed="false" aria-label="록히드마틴 내 관심종목에 넣기/빼기">☆</button></li>
+<li><a class="scard" href="../s/MPC/">
+  <div class="top2"><div style="min-width:0"><div class="nm">마라톤페트롤리엄</div><div class="cd" title="에너지">MPC · 에너지</div></div><span class="pill tone-watch"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z" stroke-linecap="round" stroke-linejoin="round"/></svg>관찰</span></div>
+  <div class="px">347.71<span class="down">−2.9%</span></div>
+  <div class="meta">매수가 417.83 · 20.2% 남음 · 조건 2/5 · <span class="ct tone-watch" title="차트 유형(참고) 상승 추세 속 조정 · 점수 59 · 방향 중립">🧭상승 중 조정</span></div>
+  <div class="pmini" title="1차 목표에 손절보다 먼저 닿은 비율 — 지난 1년 비슷한 거리(모든 기법) 3676번 · 규칙 매수가 기준"><span class="pbl">오를 가능성</span><span class="pb" aria-hidden="true"><i class="tone-stop" style="width:24%"></i></span><b class="num">24<small>%</small></b><span class="stt tone-stop">낮음</span></div>
+
+<div class="ladder" role="img" aria-label="손절가 376.05, 매수가 417.83, 1차 목표 501.40, 지금 347.71">
+  <span class="track"></span>
+  <span class="loss" style="left:20.7%;width:24.5%"></span>
+  <span class="gain" style="left:45.2%;width:48.9%"></span>
+  <span class="tick" style="left:20.7%"></span><span class="tick" style="left:45.2%;background:var(--accent)"></span><span class="tick" style="left:94.1%"></span>
+  <span class="tl" style="left:20.7%">손절</span><span class="tl" style="left:45.2%;color:var(--accent)">매수가</span><span class="tl" style="left:94.1%">목표</span>
+  <span class="now" style="left:4.1%"><b>지금</b><i></i><s></s></span>
+</div>
+</a><button type="button" class="star" data-star="MPC" data-name="마라톤페트롤리엄" aria-pressed="false" aria-label="마라톤페트롤리엄 내 관심종목에 넣기/빼기">☆</button></li>
+<li><a class="scard" href="../s/ILMN/">
+  <div class="top2"><div style="min-width:0"><div class="nm">일루미나</div><div class="cd" title="헬스케어">ILMN · 헬스케어</div></div><span class="pill tone-watch"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z" stroke-linecap="round" stroke-linejoin="round"/></svg>관찰</span></div>
+  <div class="px">198.65<span class="down">−1.5%</span></div>
+  <div class="meta">매수가 223.47 · 12.5% 남음 · 조건 2/5 · <span class="ct tone-watch" title="차트 유형(참고) 상승 추세 속 조정 · 점수 52 · 방향 하락 쪽">🧭상승 중 조정</span></div>
+  <div class="pmini" title="1차 목표에 손절보다 먼저 닿은 비율 — 지난 1년 비슷한 거리(모든 기법) 4266번 · 규칙 매수가 기준"><span class="pbl">오를 가능성</span><span class="pb" aria-hidden="true"><i class="tone-go" style="width:66%"></i></span><b class="num">66<small>%</small></b><span class="stt tone-go">높음</span></div>
+
+<div class="ladder" role="img" aria-label="손절가 201.12, 매수가 223.47, 1차 목표 230.78, 지금 198.65">
+  <span class="track"></span>
+  <span class="loss" style="left:15.8%;width:54.9%"></span>
+  <span class="gain" style="left:70.7%;width:18.0%"></span>
+  <span class="tick" style="left:15.8%"></span><span class="tick" style="left:70.7%;background:var(--accent)"></span><span class="tick" style="left:88.7%"></span>
+  <span class="tl" style="left:15.8%">손절</span><span class="tl" style="left:70.7%;color:var(--accent)">매수가</span><span class="tl" style="left:88.7%">목표</span>
+  <span class="now" style="left:9.8%"><b>지금</b><i></i><s></s></span>
+</div>
+</a><button type="button" class="star" data-star="ILMN" data-name="일루미나" aria-pressed="false" aria-label="일루미나 내 관심종목에 넣기/빼기">☆</button></li>
+<li><a class="scard" href="../s/457190/">
+  <div class="top2"><div style="min-width:0"><div class="nm">이수스페셜티케미컬</div><div class="cd" title="기초 화학물질 제조업">457190 · 기초 화학물질 제조업</div></div><span class="pill tone-watch"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z" stroke-linecap="round" stroke-linejoin="round"/></svg>관찰</span></div>
+  <div class="px">86,600<span class="down">−2.3%</span></div>
+  <div class="meta">매수가 93,500 · 8.0% 남음 · 조건 1/5 · <span class="ct tone-watch" title="차트 유형(참고) 바닥 탈출 시도 · 점수 66 · 방향 상승 쪽">🧭바닥 탈출</span></div>
+  <div class="pmini" title="1차 목표에 손절보다 먼저 닿은 비율 — 지난 1년 비슷한 거리(모든 기법) 1574번 · 규칙 매수가 기준"><span class="pbl">오를 가능성</span><span class="pb" aria-hidden="true"><i class="tone-ready" style="width:53%"></i></span><b class="num">53<small>%</small></b><span class="stt tone-ready">반 이상</span></div>
+
+<div class="ladder" role="img" aria-label="손절가 84,150, 매수가 93,500, 1차 목표 102,789, 지금 86,600">
+  <span class="track"></span>
+  <span class="loss" style="left:7.5%;width:41.8%"></span>
+  <span class="gain" style="left:49.3%;width:41.5%"></span>
+  <span class="tick" style="left:7.5%"></span><span class="tick" style="left:49.3%;background:var(--accent)"></span><span class="tick" style="left:90.8%"></span>
+  <span class="tl" style="left:7.5%">손절</span><span class="tl" style="left:49.3%;color:var(--accent)">매수가</span><span class="tl" style="left:90.8%">목표</span>
+  <span class="now" style="left:18.5%"><b>지금</b><i></i><s></s></span>
+</div>
+</a><button type="button" class="star" data-star="457190" data-name="이수스페셜티케미컬" aria-pressed="false" aria-label="이수스페셜티케미컬 내 관심종목에 넣기/빼기">☆</button></li>
+<li><a class="scard" href="../s/277810/">
+  <div class="top2"><div style="min-width:0"><div class="nm">레인보우로보틱스</div><div class="cd" title="특수 목적용 기계 제조업">277810 · 특수 목적용 기계 제조업</div></div><span class="pill tone-watch"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z" stroke-linecap="round" stroke-linejoin="round"/></svg>관찰</span></div>
+  <div class="px">560,000<span class="up">+0.9%</span></div>
+  <div class="meta">매수가 600,000 · 7.1% 남음 · 조건 1/5 · <span class="ct tone-watch" title="차트 유형(참고) 바닥 탈출 시도 · 점수 63 · 방향 상승 쪽">🧭바닥 탈출</span></div>
+  <div class="pmini" title="1차 목표에 손절보다 먼저 닿은 비율 — 지난 1년 비슷한 거리(모든 기법) 2925번 · 규칙 매수가 기준"><span class="pbl">오를 가능성</span><span class="pb" aria-hidden="true"><i class="tone-go" style="width:68%"></i></span><b class="num">68<small>%</small></b><span class="stt tone-go">높음</span></div>
+
+<div class="ladder" role="img" aria-label="손절가 540,000, 매수가 600,000, 1차 목표 641,981, 지금 560,000">
+  <span class="track"></span>
+  <span class="loss" style="left:8.6%;width:47.8%"></span>
+  <span class="gain" style="left:56.4%;width:33.4%"></span>
+  <span class="tick" style="left:8.6%"></span><span class="tick" style="left:56.4%;background:var(--accent)"></span><span class="tick" style="left:89.8%"></span>
+  <span class="tl" style="left:8.6%">손절</span><span class="tl" style="left:56.4%;color:var(--accent)">매수가</span><span class="tl" style="left:89.8%">목표</span>
+  <span class="now" style="left:24.5%"><b>지금</b><i></i><s></s></span>
+</div>
+</a><button type="button" class="star" data-star="277810" data-name="레인보우로보틱스" aria-pressed="false" aria-label="레인보우로보틱스 내 관심종목에 넣기/빼기">☆</button></li>
+<li><a class="scard" href="../s/011070/">
+  <div class="top2"><div style="min-width:0"><div class="nm">LG이노텍</div><div class="cd" title="전자부품 제조업">011070 · 전자부품 제조업</div></div><span class="pill tone-watch"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z" stroke-linecap="round" stroke-linejoin="round"/></svg>관찰</span></div>
+  <div class="px">323,500<span class="down">−2.4%</span></div>
+  <div class="meta">매수가 344,500 · 6.5% 남음 · 조건 3/5 · <span class="ct tone-watch" title="차트 유형(참고) 박스권 · 방향 대기 · 점수 39 · 방향 중립">🧭박스권</span></div>
+  <div class="pmini" title="1차 목표에 손절보다 먼저 닿은 비율 — 지난 1년 비슷한 거리(모든 기법) 1257번 · 규칙 매수가 기준"><span class="pbl">오를 가능성</span><span class="pb" aria-hidden="true"><i class="tone-stop" style="width:38%"></i></span><b class="num">38<small>%</small></b><span class="stt tone-stop">낮음</span></div>
+
+<div class="ladder" role="img" aria-label="손절가 310,050, 매수가 344,500, 1차 목표 416,000, 지금 323,500">
+  <span class="track"></span>
+  <span class="loss" style="left:5.1%;width:28.6%"></span>
+  <span class="gain" style="left:33.7%;width:59.4%"></span>
+  <span class="tick" style="left:5.1%"></span><span class="tick" style="left:33.7%;background:var(--accent)"></span><span class="tick" style="left:93.1%"></span>
+  <span class="tl" style="left:5.1%">손절</span><span class="tl" style="left:33.7%;color:var(--accent)">매수가</span><span class="tl" style="left:93.1%">목표</span>
+  <span class="now" style="left:16.3%"><b>지금</b><i></i><s></s></span>
+</div>
+</a><button type="button" class="star" data-star="011070" data-name="LG이노텍" aria-pressed="false" aria-label="LG이노텍 내 관심종목에 넣기/빼기">☆</button></li>
+<li><a class="scard" href="../s/108490/">
+  <div class="top2"><div style="min-width:0"><div class="nm">로보티즈</div><div class="cd" title="특수 목적용 기계 제조업">108490 · 특수 목적용 기계 제조업</div></div><span class="pill tone-watch"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z" stroke-linecap="round" stroke-linejoin="round"/></svg>관찰</span></div>
+  <div class="px">296,000<span class="up">+3.9%</span></div>
+  <div class="meta">매수가 316,000 · 6.8% 남음 · 조건 2/5 · <span class="ct tone-watch" title="차트 유형(참고) 박스권 · 방향 대기 · 점수 68 · 방향 상승 쪽">🧭박스권</span></div>
+  <div class="pmini" title="1차 목표에 손절보다 먼저 닿은 비율 — 지난 1년 비슷한 거리(모든 기법) 1574번 · 규칙 매수가 기준"><span class="pbl">오를 가능성</span><span class="pb" aria-hidden="true"><i class="tone-ready" style="width:53%"></i></span><b class="num">53<small>%</small></b><span class="stt tone-ready">반 이상</span></div>
+
+<div class="ladder" role="img" aria-label="손절가 284,400, 매수가 316,000, 1차 목표 352,000, 지금 296,000">
+  <span class="track"></span>
+  <span class="loss" style="left:7.1%;width:39.3%"></span>
+  <span class="gain" style="left:46.4%;width:44.8%"></span>
+  <span class="tick" style="left:7.1%"></span><span class="tick" style="left:46.4%;background:var(--accent)"></span><span class="tick" style="left:91.2%"></span>
+  <span class="tl" style="left:7.1%">손절</span><span class="tl" style="left:46.4%;color:var(--accent)">매수가</span><span class="tl" style="left:91.2%">목표</span>
+  <span class="now" style="left:21.5%"><b>지금</b><i></i><s></s></span>
+</div>
+</a><button type="button" class="star" data-star="108490" data-name="로보티즈" aria-pressed="false" aria-label="로보티즈 내 관심종목에 넣기/빼기">☆</button></li>
+<li><a class="scard" href="../s/AVGO/">
+  <div class="top2"><div style="min-width:0"><div class="nm">브로드컴</div><div class="cd" title="정보기술">AVGO · 정보기술</div></div><span class="pill tone-watch"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z" stroke-linecap="round" stroke-linejoin="round"/></svg>관찰</span></div>
+  <div class="px">350.80<span class="up">+8.7%</span></div>
+  <div class="meta">매수가 369.82 · 5.4% 남음 · 조건 2/5 · <span class="ct tone-watch" title="차트 유형(참고) 박스권 · 방향 대기 · 점수 55 · 방향 중립">🧭박스권</span></div>
+  <div class="pmini" title="1차 목표에 손절보다 먼저 닿은 비율 — 지난 1년 비슷한 거리(모든 기법) 2491번 · 규칙 매수가 기준"><span class="pbl">오를 가능성</span><span class="pb" aria-hidden="true"><i class="tone-ready" style="width:51%"></i></span><b class="num">51<small>%</small></b><span class="stt tone-ready">반 이상</span></div>
+
+<div class="ladder" role="img" aria-label="손절가 332.84, 매수가 369.82, 1차 목표 403.48, 지금 350.80">
+  <span class="track"></span>
+  <span class="loss" style="left:7.8%;width:43.3%"></span>
+  <span class="gain" style="left:51.1%;width:39.4%"></span>
+  <span class="tick" style="left:7.8%"></span><span class="tick" style="left:51.1%;background:var(--accent)"></span><span class="tick" style="left:90.5%"></span>
+  <span class="tl" style="left:7.8%">손절</span><span class="tl" style="left:51.1%;color:var(--accent)">매수가</span><span class="tl" style="left:90.5%">목표</span>
+  <span class="now" style="left:28.8%"><b>지금</b><i></i><s></s></span>
+</div>
+</a><button type="button" class="star" data-star="AVGO" data-name="브로드컴" aria-pressed="false" aria-label="브로드컴 내 관심종목에 넣기/빼기">☆</button></li>
+<li><a class="scard" href="../s/GNRC/">
+  <div class="top2"><div style="min-width:0"><div class="nm">제네락</div><div class="cd" title="산업재">GNRC · 산업재</div></div><span class="pill tone-watch"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z" stroke-linecap="round" stroke-linejoin="round"/></svg>관찰</span></div>
+  <div class="px">205.56<span class="up">+1.1%</span></div>
+  <div class="meta">매수가 237.99 · 15.8% 남음 · 조건 2/5 · <span class="ct tone-watch" title="차트 유형(참고) 박스권 · 방향 대기 · 점수 55 · 방향 중립">🧭박스권</span></div>
+  <div class="pmini" title="1차 목표에 손절보다 먼저 닿은 비율 — 지난 1년 비슷한 거리(모든 기법) 2357번 · 규칙 매수가 기준"><span class="pbl">오를 가능성</span><span class="pb" aria-hidden="true"><i class="tone-wait" style="width:41%"></i></span><b class="num">41<small>%</small></b><span class="stt tone-wait">보통</span></div>
+
+<div class="ladder" role="img" aria-label="손절가 214.19, 매수가 237.99, 1차 목표 269.36, 지금 205.56">
+  <span class="track"></span>
+  <span class="loss" style="left:17.4%;width:32.5%"></span>
+  <span class="gain" style="left:49.9%;width:42.7%"></span>
+  <span class="tick" style="left:17.4%"></span><span class="tick" style="left:49.9%;background:var(--accent)"></span><span class="tick" style="left:92.6%"></span>
+  <span class="tl" style="left:17.4%">손절</span><span class="tl" style="left:49.9%;color:var(--accent)">매수가</span><span class="tl" style="left:92.6%">목표</span>
+  <span class="now" style="left:5.6%"><b>지금</b><i></i><s></s></span>
+</div>
+</a><button type="button" class="star" data-star="GNRC" data-name="제네락" aria-pressed="false" aria-label="제네락 내 관심종목에 넣기/빼기">☆</button></li>
+<li><a class="scard" href="../s/MU/">
+  <div class="top2"><div style="min-width:0"><div class="nm">마이크론</div><div class="cd" title="정보기술">MU · 정보기술</div></div><span class="pill tone-watch"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z" stroke-linecap="round" stroke-linejoin="round"/></svg>관찰</span></div>
+  <div class="px">756.75<span class="up">+6.6%</span></div>
+  <div class="meta">매수가 799.70 · 5.7% 남음 · 조건 2/5 · <span class="ct tone-watch" title="차트 유형(참고) 박스권 · 방향 대기 · 점수 53 · 방향 중립">🧭박스권</span></div>
+  <div class="pmini" title="1차 목표에 손절보다 먼저 닿은 비율 — 지난 1년 비슷한 거리(모든 기법) 4266번 · 규칙 매수가 기준"><span class="pbl">오를 가능성</span><span class="pb" aria-hidden="true"><i class="tone-go" style="width:66%"></i></span><b class="num">66<small>%</small></b><span class="stt tone-go">높음</span></div>
+
+<div class="ladder" role="img" aria-label="손절가 719.73, 매수가 799.70, 1차 목표 827.58, 지금 756.75">
+  <span class="track"></span>
+  <span class="loss" style="left:10.4%;width:57.6%"></span>
+  <span class="gain" style="left:68.0%;width:20.1%"></span>
+  <span class="tick" style="left:10.4%"></span><span class="tick" style="left:68.0%;background:var(--accent)"></span><span class="tick" style="left:88.1%"></span>
+  <span class="tl" style="left:10.4%">손절</span><span class="tl" style="left:68.0%;color:var(--accent)">매수가</span><span class="tl" style="left:88.1%">목표</span>
+  <span class="now" style="left:37.0%"><b>지금</b><i></i><s></s></span>
+</div>
+</a><button type="button" class="star" data-star="MU" data-name="마이크론" aria-pressed="false" aria-label="마이크론 내 관심종목에 넣기/빼기">☆</button></li>
+<li><a class="scard" href="../s/009150/">
+  <div class="top2"><div style="min-width:0"><div class="nm">삼성전기</div><div class="cd" title="전자부품 제조업">009150 · 전자부품 제조업</div></div><span class="pill tone-watch"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z" stroke-linecap="round" stroke-linejoin="round"/></svg>관찰</span></div>
+  <div class="px">915,000<span class="down">−5.2%</span></div>
+  <div class="meta">매수가 1,104,000 · 20.7% 남음 · 조건 2/5 · <span class="ct tone-watch" title="차트 유형(참고) 박스권 · 방향 대기 · 점수 52 · 방향 중립">🧭박스권</span></div>
+  <div class="pmini" title="1차 목표에 손절보다 먼저 닿은 비율 — 지난 1년 비슷한 거리(모든 기법) 2925번 · 규칙 매수가 기준"><span class="pbl">오를 가능성</span><span class="pb" aria-hidden="true"><i class="tone-go" style="width:68%"></i></span><b class="num">68<small>%</small></b><span class="stt tone-go">높음</span></div>
+
+<div class="ladder" role="img" aria-label="손절가 993,600, 매수가 1,104,000, 1차 목표 1,156,541, 지금 915,000">
+  <span class="track"></span>
+  <span class="loss" style="left:34.2%;width:39.1%"></span>
+  <span class="gain" style="left:73.3%;width:18.5%"></span>
+  <span class="tick" style="left:34.2%"></span><span class="tick" style="left:73.3%;background:var(--accent)"></span><span class="tick" style="left:91.8%"></span>
+  <span class="tl" style="left:34.2%">손절</span><span class="tl" style="left:73.3%;color:var(--accent)">매수가</span><span class="tl" style="left:91.8%">목표</span>
+  <span class="now" style="left:6.5%"><b>지금</b><i></i><s></s></span>
+</div>
+</a><button type="button" class="star" data-star="009150" data-name="삼성전기" aria-pressed="false" aria-label="삼성전기 내 관심종목에 넣기/빼기">☆</button></li>
+<li><a class="scard" href="../s/006400/">
+  <div class="top2"><div style="min-width:0"><div class="nm">삼성SDI</div><div class="cd" title="일차전지 및 이차전지 제조업">006400 · 일차전지 및 이차전지 제조업</div></div><span class="pill tone-watch"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z" stroke-linecap="round" stroke-linejoin="round"/></svg>관찰</span></div>
+  <div class="px">460,000<span class="down">−2.8%</span></div>
+  <div class="meta">매수가 512,000 · 11.3% 남음 · 조건 2/5 · <span class="ct tone-watch" title="차트 유형(참고) 박스권 · 방향 대기 · 점수 50 · 방향 중립">🧭박스권</span></div>
+  <div class="pmini" title="1차 목표에 손절보다 먼저 닿은 비율 — 지난 1년 비슷한 거리(모든 기법) 2925번 · 규칙 매수가 기준"><span class="pbl">오를 가능성</span><span class="pb" aria-hidden="true"><i class="tone-go" style="width:68%"></i></span><b class="num">68<small>%</small></b><span class="stt tone-go">높음</span></div>
+
+<div class="ladder" role="img" aria-label="손절가 460,800, 매수가 512,000, 1차 목표 550,610, 지금 460,000">
+  <span class="track"></span>
+  <span class="loss" style="left:9.0%;width:46.2%"></span>
+  <span class="gain" style="left:55.2%;width:34.9%"></span>
+  <span class="tick" style="left:9.0%"></span><span class="tick" style="left:55.2%;background:var(--accent)"></span><span class="tick" style="left:90.1%"></span>
+  <span class="tl" style="left:9.0%">손절</span><span class="tl" style="left:55.2%;color:var(--accent)">매수가</span><span class="tl" style="left:90.1%">목표</span>
+  <span class="now" style="left:8.3%"><b>지금</b><i></i><s></s></span>
+</div>
+</a><button type="button" class="star" data-star="006400" data-name="삼성SDI" aria-pressed="false" aria-label="삼성SDI 내 관심종목에 넣기/빼기">☆</button></li>
+<li><a class="scard" href="../s/066570/">
+  <div class="top2"><div style="min-width:0"><div class="nm">LG전자</div><div class="cd" title="통신 및 방송 장비 제조업">066570 · 통신 및 방송 장비 제조업</div></div><span class="pill tone-watch"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z" stroke-linecap="round" stroke-linejoin="round"/></svg>관찰</span></div>
+  <div class="px">147,800<span class="down">−3.5%</span></div>
+  <div class="meta">매수가 168,200 · 13.8% 남음 · 조건 2/5 · <span class="ct tone-watch" title="차트 유형(참고) 박스권 · 방향 대기 · 점수 50 · 방향 중립">🧭박스권</span></div>
+  <div class="pmini" title="1차 목표에 손절보다 먼저 닿은 비율 — 지난 1년 비슷한 거리(모든 기법) 2925번 · 규칙 매수가 기준"><span class="pbl">오를 가능성</span><span class="pb" aria-hidden="true"><i class="tone-go" style="width:68%"></i></span><b class="num">68<small>%</small></b><span class="stt tone-go">높음</span></div>
+
+<div class="ladder" role="img" aria-label="손절가 151,380, 매수가 168,200, 1차 목표 175,178, 지금 147,800">
+  <span class="track"></span>
+  <span class="loss" style="left:19.3%;width:49.7%"></span>
+  <span class="gain" style="left:69.0%;width:20.6%"></span>
+  <span class="tick" style="left:19.3%"></span><span class="tick" style="left:69.0%;background:var(--accent)"></span><span class="tick" style="left:89.6%"></span>
+  <span class="tl" style="left:19.3%">손절</span><span class="tl" style="left:69.0%;color:var(--accent)">매수가</span><span class="tl" style="left:89.6%">목표</span>
+  <span class="now" style="left:8.7%"><b>지금</b><i></i><s></s></span>
+</div>
+</a><button type="button" class="star" data-star="066570" data-name="LG전자" aria-pressed="false" aria-label="LG전자 내 관심종목에 넣기/빼기">☆</button></li>
+<li><a class="scard" href="../s/000660/">
+  <div class="top2"><div style="min-width:0"><div class="nm">SK하이닉스</div><div class="cd" title="반도체 제조업">000660 · 반도체 제조업</div></div><span class="pill tone-watch"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z" stroke-linecap="round" stroke-linejoin="round"/></svg>관찰</span></div>
+  <div class="px">1,194,000<span class="down">−4.7%</span></div>
+  <div class="meta">매수가 1,431,000 · 19.8% 남음 · 조건 2/5 · <span class="ct tone-watch" title="차트 유형(참고) 박스권 · 방향 대기 · 점수 50 · 방향 중립">🧭박스권</span></div>
+  <div class="pmini" title="1차 목표에 손절보다 먼저 닿은 비율 — 지난 1년 비슷한 거리(모든 기법) 2925번 · 규칙 매수가 기준"><span class="pbl">오를 가능성</span><span class="pb" aria-hidden="true"><i class="tone-go" style="width:68%"></i></span><b class="num">68<small>%</small></b><span class="stt tone-go">높음</span></div>
+
+<div class="ladder" role="img" aria-label="손절가 1,287,900, 매수가 1,431,000, 1차 목표 1,484,500, 지금 1,194,000">
+  <span class="track"></span>
+  <span class="loss" style="left:34.2%;width:41.6%"></span>
+  <span class="gain" style="left:75.8%;width:15.6%"></span>
+  <span class="tick" style="left:34.2%"></span><span class="tick" style="left:75.8%;background:var(--accent)"></span><span class="tick" style="left:91.4%"></span>
+  <span class="tl" style="left:34.2%">손절</span><span class="tl" style="left:75.8%;color:var(--accent)">매수가</span><span class="tl" style="left:91.4%">목표</span>
+  <span class="now" style="left:6.9%"><b>지금</b><i></i><s></s></span>
+</div>
+</a><button type="button" class="star" data-star="000660" data-name="SK하이닉스" aria-pressed="false" aria-label="SK하이닉스 내 관심종목에 넣기/빼기">☆</button></li>
+<li><a class="scard" href="../s/010120/">
+  <div class="top2"><div style="min-width:0"><div class="nm">LS ELECTRIC</div><div class="cd" title="전동기, 발전기 및 전기 변환">010120 · 전동기, 발전기 및 전기 변환</div></div><span class="pill tone-watch"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z" stroke-linecap="round" stroke-linejoin="round"/></svg>관찰</span></div>
+  <div class="px">145,900<span class="down">−4.8%</span></div>
+  <div class="meta">매수가 174,900 · 19.9% 남음 · 조건 2/5 · <span class="ct tone-watch" title="차트 유형(참고) 박스권 · 방향 대기 · 점수 50 · 방향 중립">🧭박스권</span></div>
+  <div class="pmini" title="1차 목표에 손절보다 먼저 닿은 비율 — 지난 1년 비슷한 거리(모든 기법) 1574번 · 규칙 매수가 기준"><span class="pbl">오를 가능성</span><span class="pb" aria-hidden="true"><i class="tone-ready" style="width:53%"></i></span><b class="num">53<small>%</small></b><span class="stt tone-ready">반 이상</span></div>
+
+<div class="ladder" role="img" aria-label="손절가 157,410, 매수가 174,900, 1차 목표 190,606, 지금 145,900">
+  <span class="track"></span>
+  <span class="loss" style="left:28.1%;width:34.0%"></span>
+  <span class="gain" style="left:62.1%;width:30.5%"></span>
+  <span class="tick" style="left:28.1%"></span><span class="tick" style="left:62.1%;background:var(--accent)"></span><span class="tick" style="left:92.6%"></span>
+  <span class="tl" style="left:28.1%">손절</span><span class="tl" style="left:62.1%;color:var(--accent)">매수가</span><span class="tl" style="left:92.6%">목표</span>
+  <span class="now" style="left:5.7%"><b>지금</b><i></i><s></s></span>
+</div>
+</a><button type="button" class="star" data-star="010120" data-name="LS ELECTRIC" aria-pressed="false" aria-label="LS ELECTRIC 내 관심종목에 넣기/빼기">☆</button></li>
+<li><a class="scard" href="../s/COHR/">
+  <div class="top2"><div style="min-width:0"><div class="nm">코히런트</div><div class="cd" title="정보기술">COHR · 정보기술</div></div><span class="pill tone-watch"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z" stroke-linecap="round" stroke-linejoin="round"/></svg>관찰</span></div>
+  <div class="px">255.83<span class="up">+7.0%</span></div>
+  <div class="meta">매수가 276.75 · 8.2% 남음 · 조건 2/5 · <span class="ct tone-watch" title="차트 유형(참고) 박스권 · 방향 대기 · 점수 49 · 방향 중립">🧭박스권</span></div>
+  <div class="pmini" title="1차 목표에 손절보다 먼저 닿은 비율 — 지난 1년 비슷한 거리(모든 기법) 2491번 · 규칙 매수가 기준"><span class="pbl">오를 가능성</span><span class="pb" aria-hidden="true"><i class="tone-ready" style="width:51%"></i></span><b class="num">51<small>%</small></b><span class="stt tone-ready">반 이상</span></div>
+
+<div class="ladder" role="img" aria-label="손절가 249.08, 매수가 276.75, 1차 목표 299.01, 지금 255.83">
+  <span class="track"></span>
+  <span class="loss" style="left:8.2%;width:45.4%"></span>
+  <span class="gain" style="left:53.6%;width:36.6%"></span>
+  <span class="tick" style="left:8.2%"></span><span class="tick" style="left:53.6%;background:var(--accent)"></span><span class="tick" style="left:90.2%"></span>
+  <span class="tl" style="left:8.2%">손절</span><span class="tl" style="left:53.6%;color:var(--accent)">매수가</span><span class="tl" style="left:90.2%">목표</span>
+  <span class="now" style="left:19.3%"><b>지금</b><i></i><s></s></span>
+</div>
+</a><button type="button" class="star" data-star="COHR" data-name="코히런트" aria-pressed="false" aria-label="코히런트 내 관심종목에 넣기/빼기">☆</button></li>
+<li><a class="scard" href="../s/017670/">
+  <div class="top2"><div style="min-width:0"><div class="nm">SK텔레콤</div><div class="cd" title="전기 통신업">017670 · 전기 통신업</div></div><span class="pill tone-watch"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z" stroke-linecap="round" stroke-linejoin="round"/></svg>관찰</span></div>
+  <div class="px">72,300<span class="down">−1.8%</span></div>
+  <div class="meta">매수가 86,200 · 19.2% 남음 · 조건 2/5 · <span class="ct tone-watch" title="차트 유형(참고) 박스권 · 방향 대기 · 점수 44 · 방향 중립">🧭박스권</span></div>
+  <div class="pmini" title="1차 목표에 손절보다 먼저 닿은 비율 — 지난 1년 비슷한 거리(모든 기법) 1574번 · 규칙 매수가 기준"><span class="pbl">오를 가능성</span><span class="pb" aria-hidden="true"><i class="tone-ready" style="width:53%"></i></span><b class="num">53<small>%</small></b><span class="stt tone-ready">반 이상</span></div>
+
+<div class="ladder" role="img" aria-label="손절가 77,580, 매수가 86,200, 1차 목표 93,798, 지금 72,300">
+  <span class="track"></span>
+  <span class="loss" style="left:27.1%;width:34.7%"></span>
+  <span class="gain" style="left:61.8%;width:30.6%"></span>
+  <span class="tick" style="left:27.1%"></span><span class="tick" style="left:61.8%;background:var(--accent)"></span><span class="tick" style="left:92.4%"></span>
+  <span class="tl" style="left:27.1%">손절</span><span class="tl" style="left:61.8%;color:var(--accent)">매수가</span><span class="tl" style="left:92.4%">목표</span>
+  <span class="now" style="left:5.8%"><b>지금</b><i></i><s></s></span>
+</div>
+</a><button type="button" class="star" data-star="017670" data-name="SK텔레콤" aria-pressed="false" aria-label="SK텔레콤 내 관심종목에 넣기/빼기">☆</button></li>
+<li><a class="scard" href="../s/TSLA/">
+  <div class="top2"><div style="min-width:0"><div class="nm">테슬라</div><div class="cd" title="경기소비재">TSLA · 경기소비재</div></div><span class="pill tone-watch"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z" stroke-linecap="round" stroke-linejoin="round"/></svg>관찰</span></div>
+  <div class="px">349.17<span class="up">+0.4%</span></div>
+  <div class="meta">매수가 430.50 · 23.3% 남음 · 조건 2/5 · <span class="ct tone-wait" title="차트 유형(참고) 약세 · 반등 시도 · 점수 30 · 방향 하락 쪽">🧭약세 반등</span></div>
+  <div class="pmini" title="1차 목표에 손절보다 먼저 닿은 비율 — 지난 1년 같은 기법 · 비슷한 거리 535번 · 차트 자리 &#39;지지선 반등&#39; 기준"><span class="pbl">오를 가능성</span><span class="pb" aria-hidden="true"><i class="tone-stop" style="width:36%"></i></span><b class="num">36<small>%</small></b><span class="stt tone-stop">낮음</span></div>
+
+<div class="ladder" role="img" aria-label="손절가 387.45, 매수가 430.50, 1차 목표 516.60, 지금 349.17">
+  <span class="track"></span>
+  <span class="loss" style="left:24.5%;width:23.3%"></span>
+  <span class="gain" style="left:47.8%;width:46.6%"></span>
+  <span class="tick" style="left:24.5%"></span><span class="tick" style="left:47.8%;background:var(--accent)"></span><span class="tick" style="left:94.4%"></span>
+  <span class="tl" style="left:24.5%">손절</span><span class="tl" style="left:47.8%;color:var(--accent)">매수가</span><span class="tl" style="left:94.4%">목표</span>
+  <span class="now" style="left:3.8%"><b>지금</b><i></i><s></s></span>
+</div>
+</a><button type="button" class="star" data-star="TSLA" data-name="테슬라" aria-pressed="false" aria-label="테슬라 내 관심종목에 넣기/빼기">☆</button></li>
+  </ul>
+<noscript><div class="label" style="margin-top:10px">좋은 순서로 24개만 보여요. 나머지는 위 검색창에서 찾아보세요.</div></noscript></section>
+
+<section class="card span">
+  <details>
+    <summary>카드 읽는 법</summary>
+    <div class="body">
+      <dl class="gloss">
+        <dt><span class="pill tone-go"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5" stroke-linecap="round" stroke-linejoin="round"/></svg>매수 가능</span></dt><dd>매수 조건 4가지와 시장 날씨를 모두 통과했어요. 매수가 근처에서 살 수 있어요.</dd>
+        <dt><span class="pill tone-ready"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17L17 7M9 7h8v8" stroke-linecap="round" stroke-linejoin="round"/></svg>매수 준비</span></dt><dd>조건을 거의 채웠고 매수가에 가까워요. 매수가를 힘 있게 넘는지 지켜봐요.</dd>
+        <dt><span class="pill tone-wait"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 6v12M15 6v12" stroke-linecap="round" stroke-linejoin="round"/></svg>시장 대기</span> <span class="pill tone-wait"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 6v12M15 6v12" stroke-linecap="round" stroke-linejoin="round"/></svg>추격 금지</span></dt><dd>종목은 좋은데 시장이 나쁘거나, 이미 매수가보다 5% 넘게 올라 쫓아 사지 않아요.</dd>
+        <dt><span class="pill tone-watch"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z" stroke-linecap="round" stroke-linejoin="round"/></svg>관찰</span></dt><dd>아직 조건이 모자라요. 목록에 두고 지켜만 봐요.</dd>
+        <dt><span class="pill tone-stop"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" stroke-linecap="round" stroke-linejoin="round"/></svg>피하기</span></dt><dd>주가가 내려가는 흐름이에요. 떨어지는 칼날은 잡지 않아요.</dd>
+        <dt>막대(손절 · 매수가 · 목표)</dt><dd>동그라미가 지금 가격이에요. 매수가에서 사면 손절가(−10%) 아래에서 팔고, 목표(+20%)에서 절반을 팔아요.</dd>
+        <dt>조건 3/5</dt><dd>매수 조건 4가지 + 시장 날씨, 모두 5개 중 몇 개를 채웠는지예요.</dd>
+      </dl>
+    </div>
+  </details>
+</section>
+  </main>
+  <footer>
+    <p class="disclaim" role="note"><b>⚠ 투자 책임 안내</b> — 이 사이트는 개인 투자 규칙을 점검하는 곳이에요. <b>투자 자문이나 매수·매도 추천이 아니에요.</b> 모든 판단과 책임은 본인에게 있어요. 여기 나온 목록·점수·과거 성적은 앞으로의 수익을 보장하지 않고, 원금을 잃을 수 있어요.</p>
+    <p>매수 판단은 정해진 규칙으로만 내려요. <span class="badge opinion">의견</span> 표시가 붙은 건 참고용이에요. 가격은 모두 일봉 종가 기준이에요.</p>
+    <p>리포트 12-12 11:22 아침 기준(다음 12-14(월) 18:10 예약 — 평일 저녁 · 아침만, 보통 몇 시간 늦게 와요) · 사이트 시세 · 뉴스 업데이트 12-12 19:02 KST<span data-ago="202612121902"></span> · 시세 출처 yfinance·FinanceDataReader · 검색엔진에 노출하지 않아요</p>
+    <div class="set">
+      <button type="button" data-set="theme">밝게/어둡게</button>
+      <button type="button" data-set="updown">상승색: 한국식/미국식</button>
+      <button type="button" data-help>⌨ 편의기능 · 단축키</button>
+      <button type="button" data-sharepage>🔗 이 쪽 공유</button>
+      <button type="button" data-install hidden>📲 홈 화면에 설치</button>
+    </div>
+  </footer>
+</div>
+<div class="toast" data-toast role="status" aria-live="polite" hidden></div>
+<script src="../static/ui.js?v=202612121902" defer></script>
+<script src="../static/hol.js?v=202612121902" defer></script>
+<script src="../static/mkt.js?v=202612121902" defer></script>
+<script src="../static/conv.js?v=202612121902" defer></script>
+</body>
+</html>
